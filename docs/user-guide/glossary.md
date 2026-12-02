@@ -13,6 +13,13 @@ A general set of election terminology can be found at this URL: [https://www.eac
 
 AuditEngine uses a methodology called "adaptive thresholding" which can adjust the mark recognition thresholds based on the habits of the voter and the darkness of the scanned image. This methodology is used when marks are recognized from the ballot, and determines whether there is a mark at the target location. But it does not work if there are very few targets on the ballot, or if there are very few marks by the voter, and in those cases it is not used. See also _[Evaluation Heuristics](#evaluation-heuristics)_ which are used to evaluate whether the marks resolve into votes whether the contest is _[Overvoted](#overvote)_ or _[Undervoted](#undervote)_. AuditEngine uses sets of larger and smaller evaluation areas to catch most circles and checks that are outside the _[Target](#target)_ symbol but are obvious voter intent.
 
+<h3 id="adjud-audit">Adjud. Audit</h3>
+
+
+A column in AuditEngine's reports. It gives the audit's results with the [audit adjudications](#audit-adjudication) applied.
+
+See also _[Amended Audit](#amended-audit)_.
+
 <h3 id="adjudicated-modified-record">Adjudicated / Modified Record</h3>
 
 
@@ -26,6 +33,8 @@ AuditEngine's own results can be adjudicated in the [AdjudiTally app](#adjudital
 
 
 This is the process of human review of ballots or ballot images and providing an interpretation of the vote on that ballot. _[Dominion](#dominion-voting-systems-dominion)_ has an adjudication module that facilitates adjudication by election staff. AuditEngine also has an _[AdjudiTally App](#adjuditally-app)_ that can help fine tune the results obtained by AuditEngine.
+
+AuditEngine's reports name the kind. A review by election staff is a _[CVR Adjudication](#cvr-adjudication)_. A review by AuditEngine's reviewers is an _[Audit Adjudication](#audit-adjudication)_.
 
 <h3 id="adjuditally-app">AdjudiTally App</h3>
 
@@ -41,6 +50,13 @@ This component of AuditEngine is a browser-based application that provides a use
 
 
 This is a cloud-based service provider that provides a range of services for storage of digital data ([S3](#s3)) and compute services ([Lambda](#lambda)), among others that are used by AuditEngine. In particular, AuditEngine uses up to 10,000 Lambda compute instances in parallel to quickly process 100,000s or millions of ballot images.
+
+<h3 id="amended-audit">Amended Audit</h3>
+
+
+A column in AuditEngine's reports. It gives the audit's results with the [CVR adjudications](#cvr-adjudication) tentatively accepted.
+
+See also _[Adjud. Audit](#adjud-audit)_.
 
 <h3 id="archive-zip-archive">Archive / Zip Archive</h3>
 
@@ -63,6 +79,13 @@ AuditEngine provides a user-friendly application that runs in the user's browser
 * [Audit Jobs](#audit-job) -- For a given District and Election, there can be one or more Audit Jobs, and these will use the data uploaded to the Election. A given Audit Job will have a [job_name](#job_name) and consists of a number of [Phases](#phase) and [Stages](#stage) in a [Pipeline](#pipeline). The Audit Job will also have a [Job Settings](#job-settings) file to configure the job. 
 
 * Users -- There is also the concept of Users, who can be related to a given district or Election, and each has permissions that can be adjusted to allow users to observe or assist in the audit.
+
+<h3 id="audit-adjudication">Audit Adjudication</h3>
+
+
+A decision by AuditEngine's own reviewers on how to read a ballot. They make it in the [AdjudiTally app](#adjuditally-app).
+
+It is separate from any [CVR adjudication](#cvr-adjudication) by the election office.
 
 <h3 id="audit-job">Audit Job</h3>
 
@@ -315,6 +338,15 @@ See also "_[Workflow](#workflow)_"
 A CSV (Character Separated Values) file is the most widely used format to express tabular data, and is frequently used by AuditEngine as the result and inputs to various Stages in the processing Pipeline. AuditEngine uses the most standard format, which uses a comma between data fields and may include double quotes in the field if there are embedded commas. These files can be read by most spreadsheet programs. A CSV file may also include JSON embedded in a given field if the field contains either a list or dictionary.
 
 All metadata files and votes from AuditEngine are resolved and flattened to CSV File formats.
+
+<h3 id="cvr-adjudication">CVR Adjudication</h3>
+
+
+The election office's review of a ballot in the [voting system](#voting-system). Election staff decide how to read its votes.
+
+[Dominion](#dominion-voting-systems-dominion) records the result in the [CVR](#cast-vote-record-cvr) as a modified record, beside the original record. See _[Adjudicated / Modified Record](#adjudicated-modified-record)_. [ES&S](#election-systems-&-software-es&s) records none.
+
+It is separate from an [audit adjudication](#audit-adjudication) by AuditEngine's reviewers.
 
 <h3 id="discrepancy-report">Discrepancy Report</h3>
 
