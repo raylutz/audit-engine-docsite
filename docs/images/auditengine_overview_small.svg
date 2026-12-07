@@ -53,7 +53,7 @@
   <path d="M100,78 V132" stroke="#0f8070" stroke-width="10" marker-end="url(#aT)"/>
   <path d="M540,78 V132" stroke="#c0601c" stroke-width="10" marker-end="url(#aO)"/>
   <text x="116" y="117" font-size="15" fill="#1b3350">Ballot images</text>
-  <text x="524" y="117" text-anchor="end" font-size="15" fill="#1b3350">Cast vote records</text>
+  <text x="524" y="117" text-anchor="end" font-size="15" fill="#1b3350">CVR and results</text>
 
   <!-- inputs -->
   <path d="M30,134 h140 l-30,45 v25 h-80 v-25 z" fill="#0f8070"/>
@@ -65,8 +65,9 @@
     <text x="178" y="207">election office</text>
     <text x="462" y="150" text-anchor="end">Copy of all</text>
     <text x="462" y="169" text-anchor="end">Cast Vote Records</text>
-    <text x="462" y="188" text-anchor="end">from the</text>
-    <text x="462" y="207" text-anchor="end">election office</text>
+    <text x="462" y="188" text-anchor="end">and Official Results</text>
+    <text x="462" y="207" text-anchor="end">from the</text>
+    <text x="462" y="226" text-anchor="end">election office</text>
   </g>
 
   <!-- images to Metadata, Map and Extract -->
@@ -81,7 +82,7 @@
   <path d="M520,204 V295 H444" fill="none" stroke="#c0601c" stroke-width="10" marker-end="url(#aO)"/>
   <text transform="translate(502,249) rotate(-90)" text-anchor="middle" font-size="15" fill="#1b3350">Metadata</text>
   <path d="M565,204 V601 H444" fill="none" stroke="#c0601c" stroke-width="10" marker-end="url(#aO)"/>
-  <text transform="translate(592,499) rotate(90)" text-anchor="middle" font-size="18" fill="#1b3350">CVR votes</text>
+  <text transform="translate(592,499) rotate(90)" text-anchor="middle" font-size="18" fill="#1b3350">CVR votes and official results</text>
 
   <!-- the five steps -->
   <g fill="#eaf0f7" stroke="#1b3350" stroke-width="3">
