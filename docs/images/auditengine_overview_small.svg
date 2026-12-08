@@ -100,7 +100,7 @@
     <use href="#iReport" x="214" y="681" width="44" height="44"/>
   </g>
   <g font-size="26" font-weight="bold" fill="#1b3350" text-anchor="middle">
-    <text x="345" y="304">Metadata</text>
+    <text x="345" y="304">Inventory</text>
     <text x="345" y="406">Map</text>
     <text x="345" y="508">Extract</text>
     <text x="345" y="610">Compare</text>

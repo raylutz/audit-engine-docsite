@@ -109,16 +109,15 @@
     <use href="#iReport" x="216" y="955" width="32" height="32"/>
   </g>
   <g font-size="24" font-weight="bold" fill="#1b3350" text-anchor="middle">
-    <text x="336" y="348">Metadata</text>
+    <text x="336" y="348">Inventory</text>
     <text x="336" y="506">Map</text>
     <text x="336" y="664">Extract</text>
     <text x="336" y="822">Compare</text>
     <text x="336" y="980">Report</text>
   </g>
   <g font-size="14" fill="#1b3350" text-anchor="middle">
-    <text x="320" y="374">Election definition (EIF).</text>
-    <text x="320" y="392">Index of every image and</text>
-    <text x="320" y="410">CVR, matched sheet by sheet.</text>
+    <text x="320" y="376">Compare counts of ballots,</text>
+    <text x="320" y="394">images, CVRs</text>
     <text x="320" y="534">Where votes can appear</text>
     <text x="320" y="552">on each ballot style</text>
     <text x="320" y="688">Analyze every image into an</text>
