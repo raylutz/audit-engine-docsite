@@ -51,7 +51,10 @@ So there is no question that AuditEngine could change an image as it is made.
 And the election office has no new software to approve for its secure area.
 
 Sheets up to 17 inches long feed as a stack on the DR-G2000 series.
-Longer sheets need the scanner's Long Document Mode, and are fed by hand, one at a time.
+Longer sheets, such as 18-inch sheets, need the scanner's Long Document Mode.
+Canon's manual says to feed sheets by hand, one at a time, in that mode.
+Whether the feeder takes a stack of longer sheets is not yet known.
+Test it with real sheets before planning the scan.
 
 ## Scanner settings
 
