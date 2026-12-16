@@ -1,5 +1,9 @@
 # ScanEngine App
 
+!!! note
+    For verification images, AuditEngine recommends the scanner maker's own software, with no other software to approve.
+    See [Verification Images](verification_images.md).
+
 State regulations frequently call for scanning some or all ballots using a scanner(s) independent from the primary voting system, and then evaluating these images using a Ballot Image Auditing (BIA) platform or a secondary voting system. AuditEngine has a companion application called ***ScanEngine*** to manage this process so it can be handled in an error free manner.
 
 Batches of ballots scanned by a scanner that is independent from the voting system can create "Verification Images" which can be processed to mitigate the hazard that hacks were implemented in the voting system to alter the images. 
