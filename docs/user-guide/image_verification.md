@@ -75,8 +75,12 @@ AuditEngine takes the images as they come:
 
 - One image for each side, front then back. This is what most scanners make.
 - Fronts only, where the scanner leaves out the backs.
-- Both sides of a sheet joined in one image, side by side, or one above the other.
+- Both sides of a sheet joined in one image, side by side, as below.
   Joined images have the advantage that the front and back of each sheet stay together.
+
+![One sheet, its front on the left and its back on the right, in one image](../images/image_verification/side_by_side_sheet.png)
+
+*One sheet from Tarrant County, Texas, 2020, its front and back joined side by side. The black boxes are the county's redactions.*
 
 AuditEngine tells the front of each sheet from its back, and turns and aligns each image itself.
 So the scanner needs no rotation or deskew of its own.
