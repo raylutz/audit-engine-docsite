@@ -61,8 +61,8 @@ Test it with real sheets before planning the scan.
 *Six scanners making verification images in San Diego County, 2026.*
 
 In the video this photo comes from, each operator took about 12 minutes for a batch of 240 sheets.
-That is about 3 seconds a sheet, including unpacking and repacking the batch.
-The scanner itself feeds much faster, so the handling sets the pace.
+That is about 3 seconds a sheet.
+The DR-G2000 series feeds 100 or more sheets a minute, so most of that time goes to handling the sheets.
 
 ## Scanner settings
 
