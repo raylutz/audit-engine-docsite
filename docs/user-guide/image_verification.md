@@ -1,7 +1,7 @@
-# Verification Images
+# Image Verification
 
 A ballot image audit reads the images the voting system made when it scanned each sheet.
-Verification images check that those images are true to the sheets.
+Image verification checks that those images are true to the sheets.
 
 A random sample of batches is scanned again, on a commercial off-the-shelf (COTS) scanner,
 with only the scanner maker's own software. AuditEngine then compares the images of each verified batch with
@@ -12,7 +12,8 @@ the voting system's images of the same batch, sheet by sheet.
 For each batch in the sample, AuditEngine reports:
 
 - The number of sheets in the verification images, and in the voting system's images of that batch.
-  They must be equal.
+  The verified batch must not have more sheets than the voting system's batch.
+  It may have fewer, if a sheet jammed or could not be scanned. The rest are still compared, and each missing sheet is listed.
 - For each sheet, the votes read from its verification images, and the votes read from the voting system's images of the same sheet.
   They must agree in every contest.
 - For each sheet, the votes in the Cast Vote Record (CVR), where the CVR lists the batch.
@@ -116,19 +117,18 @@ So a drawn batch can be found both in storage and among the images, and compared
 
 ## ES&S systems
 
-ES&S systems make batch comparison hard.
+ES&S systems do not keep track of batches.
 
 When an ES&S system reads the scanned images, from the media of a precinct scanner or from a central scanner,
 it assigns its own ID to each image. The images and the CVR do not record which media or which batch each sheet came from.
-The system's audit log may record each session, but that does not tie each image to a batch.
 So a batch of sheets can be drawn, but its images cannot be found by their IDs.
 
-There is no complete answer yet. The approaches under study are:
+The images and the CVR do record the precinct of each sheet.
+So for ES&S, use precinct batches:
 
-- Record, at the time of the original scan, the batch and the range of image IDs it was given, if the system shows them.
-- Match the images of each verified sheet to the voting system's images by their content, the ballot style and the votes,
-  among the images of the same precinct.
-- Compare the totals of a precinct instead of single sheets, where the verified batches hold all sheets of a precinct.
-  This is a weaker check.
+- Sort the sheets by precinct before the original scan, so each batch holds sheets of only one precinct.
+- Draw precincts, rather than batches, and scan all batches of each drawn precinct.
+- AuditEngine then compares the verified sheets with the voting system's images of that precinct.
+  It finds the images of each verified sheet among them by its ballot style and its votes, and compares the totals of the precinct.
 
-Talk with us about your ES&S system before planning verification images.
+Talk with us about your ES&S system before planning image verification.

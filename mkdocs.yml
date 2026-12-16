@@ -17,7 +17,7 @@ nav:
         - Sending Data:                   user-guide/sending_data.md
         - Rapid Data Backup:              user-guide/rapid_data_backup.md
         - Configuration Files:            user-guide/configuration_files.md
-        - Verification Images:            user-guide/verification_images.md
+        - Image Verification:             user-guide/image_verification.md
         - ScanEngine App:                 user-guide/scanengine.md
 #        - Running Audits:                 user-guide/running_audits_app.md
         - TargetMapper App:               user-guide/targetmapper_app.md

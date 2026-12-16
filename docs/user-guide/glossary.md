@@ -893,7 +893,7 @@ There are also audit-specific permissions for running TargetMapper and AdjudiTal
 <h3 id="verification-images-verification-phase">Verification Images, Verification Phase</h3>
 
 
-AuditEngine has an optional capability to process ballot images that are made using non-voting system scanners. We call these "Verification Images", and the workflow phase is the "Verification Phase". See [Verification Images](verification_images.md) for how to make them.
+AuditEngine has an optional capability to process ballot images that are made using non-voting system scanners. We call these "Verification Images", and the workflow phase is the "Verification Phase". See [Image Verification](image_verification.md) for how to make them.
 
 Verification images should be of precincts (or batches) that correspond to an aggregated group in the CVR or summary report. These are not run as a separate audit, but as an additional 5th phase in the pipeline of the subject audit. If the Paper-Centric workflow is used, then these can be considered to be of primary concern rather than as an optional add-on.
 
