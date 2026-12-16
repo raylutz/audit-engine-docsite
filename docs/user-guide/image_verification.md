@@ -56,6 +56,10 @@ Canon's manual says to feed sheets by hand, one at a time, in that mode.
 Whether the feeder takes a stack of longer sheets is not yet known.
 Test it with real sheets before planning the scan.
 
+![Six desktop scanners in a row, each with an operator, making verification images](../images/image_verification/san_diego_six_scanners.webp)
+
+*Six scanners making verification images in San Diego County, 2026.*
+
 ## Scanner settings
 
 | Setting | Value |
