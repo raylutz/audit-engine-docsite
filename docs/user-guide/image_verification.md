@@ -58,21 +58,34 @@ Longer sheets need the scanner's Long Document Mode, and are fed by hand, one at
 | File type | PDF, one file for all images of a batch |
 | Compression | CCITT Group 4, if the software offers it |
 | Double feed detection | On, by the ultrasonic sensor |
-| Blank page skip | Off |
+| Blank page skip | Off, preferably |
 | Deskew, rotation, auto crop | Off |
 | Image enhancement | Off: color drop-out, background removal, text thickening, hole removal |
 | Searchable PDF, compact PDF | Off |
 
-Blank page skip must be off. Each sheet has two images in the file, one for each side, even when the back is blank.
-Otherwise the images of fronts and backs can no longer be paired.
+With blank page skip off, each sheet has two images in the file, one for each side, even when the back is blank.
+That keeps the images of each sheet together in a fixed order.
 
 Black and white images with CCITT Group 4 compression are small, about 70 KB for each side of a sheet.
 They are also what most voting systems make.
 
+## How the images may be laid out
+
+AuditEngine takes the images as they come:
+
+- One image for each side, front then back. This is what most scanners make.
+- Fronts only, where the scanner leaves out the backs.
+- Both sides of a sheet joined in one image, side by side, or one above the other.
+  Joined images have the advantage that the front and back of each sheet stay together.
+
+AuditEngine tells the front of each sheet from its back, and turns and aligns each image itself.
+So the scanner needs no rotation or deskew of its own.
+
 ## One file for each batch
 
-- Save the images of each batch as one PDF file. It holds one image for each side, in scan order: front, back, front, back.
-- Name the file by the batch ID the voting system uses. No other text, no spaces.
+- Save the images of each batch as one PDF file, in scan order.
+- Name the file by the batch ID. For Dominion, use the voting system's batch ID.
+  For other systems, use the label of the batch in storage. No other text, no spaces.
 - If many batches are scanned in one run, put a patch code sheet in front of each batch.
   CaptureOnTouch then starts a new file at each patch code sheet, and leaves its image out of the file.
 - Put the PDF files of a session in one ZIP file. Use the standard ZIP format, not 7z.
@@ -121,14 +134,11 @@ ES&S systems do not keep track of batches.
 
 When an ES&S system reads the scanned images, from the media of a precinct scanner or from a central scanner,
 it assigns its own ID to each image. The images and the CVR do not record which media or which batch each sheet came from.
-So a batch of sheets can be drawn, but its images cannot be found by their IDs.
+So a batch of sheets can be drawn and scanned, but its images cannot be found among the voting system's images by their IDs.
 
-The images and the CVR do record the precinct of each sheet.
-So for ES&S, use precinct batches:
-
-- Sort the sheets by precinct before the original scan, so each batch holds sheets of only one precinct.
-- Draw precincts, rather than batches, and scan all batches of each drawn precinct.
-- AuditEngine then compares the verified sheets with the voting system's images of that precinct.
-  It finds the images of each verified sheet among them by its ballot style and its votes, and compares the totals of the precinct.
+Instead, AuditEngine groups the sheets by what is encoded on each sheet, such as its ballot style.
+It reads that code from each verified sheet, and looks among the voting system's images with the same code.
+There it finds the images of each verified sheet by its votes, and compares them.
+The sheets need no sorting before the original scan.
 
 Talk with us about your ES&S system before planning image verification.
