@@ -80,7 +80,7 @@ AuditEngine takes the images as they come:
 
 ![One sheet, its front on the left and its back on the right, in one image](../images/image_verification/side_by_side_sheet.png)
 
-*One sheet from Tarrant County, Texas, 2020, its front and back joined side by side. The black boxes are the county's redactions.*
+*One hand-marked sheet from Tarrant County, Texas, 2020, as the county provided it: front on the left, back on the right, in one image.*
 
 AuditEngine tells the front of each sheet from its back, and turns and aligns each image itself.
 So the scanner needs no rotation or deskew of its own.
