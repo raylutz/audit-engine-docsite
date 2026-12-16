@@ -38,6 +38,11 @@ Any production document scanner that scans both sides of a sheet in one pass, wi
 The Canon imageFORMULA DR-G2000 series, the DR-G2140, DR-G2110 and DR-G2090, is a good choice.
 It makes 200 to 290 images a minute, holds 300 to 500 sheets, and stops when two sheets feed together.
 It is a popular scanner, so an election office may already have one.
+
+![The Canon imageFORMULA DR-G2140 production document scanner](../images/image_verification/canon_dr_g2140.png)
+
+*The Canon imageFORMULA DR-G2140.*
+
 The [ScanEngine App](scanengine.md) page lists other suitable scanners.
 
 Use the software that comes with the scanner, such as Canon's CaptureOnTouch.
