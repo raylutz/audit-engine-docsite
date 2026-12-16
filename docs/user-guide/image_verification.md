@@ -60,6 +60,10 @@ Test it with real sheets before planning the scan.
 
 *Six scanners making verification images in San Diego County, 2026.*
 
+In the video this photo comes from, each operator took about 12 minutes for a batch of 240 sheets.
+That is about 3 seconds a sheet, including unpacking and repacking the batch.
+The scanner itself feeds much faster, so the handling sets the pace.
+
 ## Scanner settings
 
 | Setting | Value |
