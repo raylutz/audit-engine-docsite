@@ -17,7 +17,7 @@ The table compares the approaches, from a hand audit of paper alone to image ver
 | Hand paper audit | PBHT or RLA | None | Hard to cover all contests, and to sample from all batches. | High cost, slow. |
 | BIA only | None | BIA, all contests | An independent tabulation, reconciled with the CVR. If the images were altered, it would not detect it. | Lowest cost, fastest. |
 | Hand paper audit and BIA | PBHT or RLA | BIA, all contests | Compares the hand tally with the image audit, per batch or per ballot. It verifies the images on a sampling basis, so the percentage can be lower. | High cost and slow, but thorough. |
-| Scan paper and BIA | An independent scan of a percentage of batches, or of all RLA samples, and one batch tallied by hand | BIA, all contests, and image verification | Verifies the images sheet by sheet in the scanned batches. | Low cost. About 200 times faster than a hand audit. |
+| Scan paper and BIA | An independent scan of a percentage of batches, or of all RLA samples, and one batch tallied by hand | BIA, all contests, and image verification | Verifies the images sheet by sheet in the scanned batches. | Low cost. About 100 to 200 times faster per sheet than a hand tally. See [Time per sheet](#time-per-sheet). |
 | Random image comparison and BIA | Bernoulli sampling of images during scanning, as snapshots | BIA, all contests | No new equipment, but Bernoulli sampling is a new procedure. | Low cost, faster than a hand audit. |
 
 - BIA is a ballot image audit, such as AuditEngine performs.
@@ -30,6 +30,25 @@ Both look at the paper, and give results for specific sheets.
 So the pair verifies the images on a random basis, under one condition.
 For a fixed percentage audit by batch, the same batches must be found in the BIA.
 For an RLA, the audit staff must record the votes they read on each sampled ballot, with snapshots of those ballots.
+
+## Time per sheet
+
+These times were measured in San Diego County.
+
+| Method | Time per sheet | Source |
+| :----- | :------------- | :----- |
+| Hand tally, 2010 | About 5 minutes | A precinct of 200 ballots took about 16 hours: 14 hours of tallying and 2 hours of overhead. On the video, the tallying alone took 255 seconds a sheet. See [the 2010 manual tally](https://copswiki.org/Common/M1903). |
+| Hand tally, 2026 | About 10 minutes | Timed by observers of the 2026 manual tally. |
+| Verification scan, 2026 | About 3 seconds | Each operator took about 12 minutes for a batch of 240 sheets. See [Equipment](#equipment). |
+
+So a verification scan is about 100 to 200 times faster per sheet than a hand tally.
+
+- The hand tally times assume that no batch is tallied again.
+  A batch whose totals do not agree is tallied again, sometimes several times.
+- Each batch also needs its totals added up and checked.
+  In 2010 that took about 27 minutes to total the contests and 20 minutes to check the results.
+- A ballot with more contests takes longer to tally.
+  A ballot with a single contest can be sorted into stacks and counted, which is much faster.
 
 ## What the comparison shows
 
@@ -46,7 +65,7 @@ Both sets of images are read by the same software, with the same map of each bal
 So any difference points to one sheet. That sheet can then be pulled from the batch and looked at by eye.
 
 Every contest on every sheet of a batch is compared.
-A hand tally of the same batch usually covers only some contests, and takes much longer.
+A hand tally of the same batch usually covers only some contests, and takes 100 to 200 times longer per sheet.
 
 ## Choosing the batches
 
