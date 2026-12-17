@@ -7,6 +7,30 @@ A random sample of batches is scanned again, on a commercial off-the-shelf (COTS
 with only the scanner maker's own software. AuditEngine then compares the images of each verified batch with
 the voting system's images of the same batch, sheet by sheet.
 
+## Migration plan
+
+An audit can look at the paper, at the images, or at both.
+The table compares the approaches, from a hand audit of paper alone to image verification.
+
+| Approach | Paper ballot inspection | Image audit | Evaluation | Cost and speed |
+| :------- | :---------------------- | :---------- | :--------- | :------------- |
+| Hand paper audit | PBHT or RLA | None | Hard to cover all contests, and to sample from all batches. | High cost, slow. |
+| BIA only | None | BIA, all contests | An independent tabulation, reconciled with the CVR. If the images were altered, it would not detect it. | Lowest cost, fastest. |
+| Hand paper audit and BIA | PBHT or RLA | BIA, all contests | Compares the hand tally with the image audit, per batch or per ballot. It verifies the images on a sampling basis, so the percentage can be lower. | High cost and slow, but thorough. |
+| Scan paper and BIA | An independent scan of a percentage of batches, or of all RLA samples, and one batch tallied by hand | BIA, all contests, and image verification | Verifies the images sheet by sheet in the scanned batches. | Low cost. About 200 times faster than a hand audit. |
+| Random image comparison and BIA | Bernoulli sampling of images during scanning, as snapshots | BIA, all contests | No new equipment, but Bernoulli sampling is a new procedure. | Low cost, faster than a hand audit. |
+
+- BIA is a ballot image audit, such as AuditEngine performs.
+- PBHT is a percentage batch hand tally. It counts a fixed percentage of batches by hand, as in a fixed percentage audit (FPA).
+- RLA is a risk-limiting audit.
+- CVR is the Cast Vote Record.
+
+A BIA can be paired with a fixed percentage audit or with an RLA.
+Both look at the paper, and give results for specific sheets.
+So the pair verifies the images on a random basis, under one condition.
+For a fixed percentage audit by batch, the same batches must be found in the BIA.
+For an RLA, the audit staff must record the votes they read on each sampled ballot, with snapshots of those ballots.
+
 ## What the comparison shows
 
 For each batch in the sample, AuditEngine reports:
