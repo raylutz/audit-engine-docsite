@@ -69,6 +69,9 @@ A hand tally of the same batch usually covers only some contests, and takes 100 
 
 ## Choosing the batches
 
+- Before the draw, publish a report of every batch, with the totals of every contest in each batch.
+  It is the reference for the whole election, not only for the batches drawn.
+  A total cannot then be changed to match a batch once it is drawn.
 - Draw the batches in public, from the list of all batches, for example with ten-sided dice.
 - The batches drawn for a manual tally, such as the 1% manual tally in California, can be used.
   The same sheets are then handled once, for both.
