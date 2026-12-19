@@ -290,8 +290,10 @@ it assigns its own ID to each image. The images and the CVR do not record which 
 So a batch of sheets can be drawn and scanned, but its images cannot be found among the voting system's images by their IDs.
 
 Without batches, it is not feasible at present to match arbitrary batches with their images in ES&S systems.
-To make auditing possible, sort the ballots by precinct before the original scan.
-Then draw precincts at random for the verification scans.
+To make auditing possible, sort the ballots by precinct before drawing them at random for the audit.
+Each precinct is then a batch, and all other procedures are the same.
+No sorting is needed before the original scan.
+The voting system and the ballot image audit both know each sheet's precinct from what is encoded on it.
 
 ## Summary
 
