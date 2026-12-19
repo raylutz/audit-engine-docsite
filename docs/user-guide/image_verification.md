@@ -3,6 +3,10 @@
 A ballot image audit reads the images the voting system made when it scanned each sheet.
 Image verification checks that those images are true to the sheets.
 
+There are several ways to verify the images. All are faster and cost less than a 1% manual tally.
+They are compared in the [Migration plan](#migration-plan) and described in [Ways to verify the images](#ways-to-verify-the-images).
+
+Most of this page describes one of them, the independent scan of batches.
 A random sample of batches is scanned again, on a commercial off-the-shelf (COTS) scanner,
 with only the scanner maker's own software. AuditEngine then compares the images of each verified batch with
 the voting system's images of the same batch, sheet by sheet.
@@ -25,11 +29,51 @@ The table compares the approaches, from a hand audit of paper alone to image ver
 - RLA is a risk-limiting audit.
 - CVR is the Cast Vote Record.
 
-A BIA can be paired with a fixed percentage audit or with an RLA.
-Both look at the paper, and give results for specific sheets.
-So the pair verifies the images on a random basis, under one condition.
-For a fixed percentage audit by batch, the same batches must be found in the BIA.
-For an RLA, the audit staff must record the votes they read on each sampled ballot, with snapshots of those ballots.
+## Ways to verify the images
+
+### Using an audit of the paper
+
+An audit that looks at the paper can also verify the images.
+A ballot image audit first retabulates 100% of the images, in every contest.
+Its result for each batch or ballot is then compared with the hand count of the same batch or ballot.
+
+- A manual tally by batch, such as California's 1% manual tally, works if each batch tallied can be found in the voting system's reports and among the ballot images.
+  The totals of each batch are then compared with the image audit's totals for that batch.
+- A risk-limiting audit works if each sampled ballot can be found among the images by its ballot ID.
+  The votes the audit staff read on each sampled ballot are then compared with the image audit's result for that sheet.
+  The staff must record those votes, with a snapshot of each ballot.
+
+This closes the loop.
+The images are checked to the same extent as the paper audit is complete.
+If the paper audit is accepted as adequate, the image audit verified by it is adequate too.
+
+### Scanning the drawn batches
+
+The batches drawn for a manual tally need not be tallied by hand.
+They can be scanned instead, on scanners that are not part of the voting system and have no connection to it.
+AuditEngine reads those images and gives a result for each batch.
+It compares that result with the voting system's images and results for the same batch, sheet by sheet.
+So the sample checks the image audit of 100% of the ballots and contests.
+
+Scanning takes about 3 seconds a sheet, with all handling.
+A batch tallied by hand takes a team of three people 16 to 30 hours or more.
+See [Time per sheet](#time-per-sheet).
+
+At least one drawn batch is also tallied by hand.
+That checks the verification scans, which in turn check the voting system.
+
+This is close to what election offices already do.
+Many already have COTS scanners and the software that comes with them.
+
+### Sampling sheets during the original scan
+
+Sheets can be drawn at random as the voting system scans them, and compared with the images it makes.
+This is Bernoulli sampling, described in [Bernoulli Ballot Polling](https://arxiv.org/abs/1812.06361).
+It gives samples like those of a risk-limiting audit.
+
+Each comparison must leave a record. A statement that all sheets matched is not enough.
+For example, staff can photograph each drawn sheet with a phone and enter its ballot ID.
+The image of that sheet is then found later by its ID, and the match can be checked by anyone.
 
 ## Time per sheet
 
@@ -75,6 +119,7 @@ A hand tally of the same batch usually covers only some contests, and takes 100 
 - Draw the batches in public, from the list of all batches, for example with ten-sided dice.
 - The batches drawn for a manual tally, such as the 1% manual tally in California, can be used.
   The same sheets are then handled once, for both.
+- Tally at least one drawn batch by hand, to check the verification scans.
 - Keep the seals of each drawn batch intact until it is scanned.
 - Scan the sheets of each batch in the order they are stored. That is the order the voting system scanned them.
 
