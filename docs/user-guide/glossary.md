@@ -16,7 +16,7 @@ AuditEngine uses a methodology called "adaptive thresholding" which can adjust t
 <h3 id="adjudicated-modified-record">Adjudicated / Modified Record</h3>
 
 
-Some [voting systems](#voting-system), such as [Dominion](#dominion-voting-systems-dominion), give a modified record of a [sheet](#sheet) as well as the original record in the [CVR](#cast-vote-record-cvr).
+Some [voting systems](#voting-system), such as [Liberty Vote](#dominion-voting-systems-dominion), give a modified record of a [sheet](#sheet) as well as the original record in the [CVR](#cast-vote-record-cvr).
 
 Election staff make the modified record when they review the sheet. It holds every contest on the sheet, and may change none or several of them. An unchanged contest does not show whether staff examined it.
 
@@ -25,7 +25,7 @@ AuditEngine's own results can be adjudicated in the [AdjudiTally app](#adjudital
 <h3 id="adjudication">Adjudication</h3>
 
 
-This is the process of human review of ballots or ballot images and providing an interpretation of the vote on that ballot. _[Dominion](#dominion-voting-systems-dominion)_ has an adjudication module that facilitates adjudication by election staff. AuditEngine also has an _[AdjudiTally App](#adjuditally-app)_ that can help fine tune the results obtained by AuditEngine.
+This is the process of human review of ballots or ballot images and providing an interpretation of the vote on that ballot. _[Liberty Vote](#dominion-voting-systems-dominion)_ has an adjudication module that facilitates adjudication by election staff. AuditEngine also has an _[AdjudiTally App](#adjuditally-app)_ that can help fine tune the results obtained by AuditEngine.
 
 <h3 id="adjuditally-app">AdjudiTally App</h3>
 
@@ -107,7 +107,7 @@ See _[Ballot Image](#ballot-image)._
 <h3 id="ballot_id">ballot_id</h3>
 
 
-A unique designator used by the voting system to refer to a specific ballot. It is either an integer or a compound value with parts. [ES&S](#election-systems-&-software-es&s) uses integers from 1 on up. [Dominion](#dominion-voting-systems-dominion) uses a three-part number separated with underscores, like 02438_00043_293456, where the first part is the tabulator number, the second part is the batch processed by that tabulator (starts at 1) and then the final number is the RecordId, which sometimes starts at 1 and increments and other times is pseudo-random. This term is defined by AuditEngine. There may be gaps in these numbers and they are likely also defined randomly, esp. when ballots are cast in-person. 
+A unique designator used by the voting system to refer to a specific ballot. It is either an integer or a compound value with parts. [ES&S](#election-systems-&-software-es&s) uses integers from 1 on up. [Liberty Vote](#dominion-voting-systems-dominion) uses a three-part number separated with underscores, like 02438_00043_293456, where the first part is the tabulator number, the second part is the batch processed by that tabulator (starts at 1) and then the final number is the RecordId, which sometimes starts at 1 and increments and other times is pseudo-random. This term is defined by AuditEngine. There may be gaps in these numbers and they are likely also defined randomly, esp. when ballots are cast in-person. 
 
 <h3 id="ballot-anonymity">Ballot Anonymity</h3>
 
@@ -119,7 +119,7 @@ Because there are these edge cases where the linkage between the voter and their
 <h3 id="ballot-image">Ballot Image</h3>
 
 
-Election systems today create digital pictures of both sides of each ballot sheet. These images can be exported by the [Election Management System (EMS)](#election-management-system-ems) in standard formats, such as PDF (Adobe Portable Document Format, used by [ES&S](#election-systems-&-software-es&s) generally with both the front and back in the same file), multipage TIFF (Tagged Image File Format; [Dominion](#dominion-voting-systems-dominion) uses these, with three pages in one file, the front, back and AuditMark(tm) graphical image of the voting system evaluation), or PNG (Portable Network Graphics; [Dominion](#dominion-voting-systems-dominion) uses this format, typically with all three pages combined into a single tall image.) Clear Ballot uses JPEG format files, and Hart uses TIFF format.
+Election systems today create digital pictures of both sides of each ballot sheet. These images can be exported by the [Election Management System (EMS)](#election-management-system-ems) in standard formats, such as PDF (Adobe Portable Document Format, used by [ES&S](#election-systems-&-software-es&s) generally with both the front and back in the same file), multipage TIFF (Tagged Image File Format; [Liberty Vote](#dominion-voting-systems-dominion) uses these, with three pages in one file, the front, back and AuditMark(tm) graphical image of the voting system evaluation), or PNG (Portable Network Graphics; [Liberty Vote](#dominion-voting-systems-dominion) uses this format, typically with all three pages combined into a single tall image.) Clear Ballot uses JPEG format files, and Hart uses TIFF format.
 
 Please note that the term "Ballot Image" has a deprecated meaning. Previously, it was used to mean digital inputs by the user at a _[Direct-Recording Electronic (DRE)](#direct-recording-electronic-dre-voting-machines)_ machine or another touch-screen machine. The term "image" is used in computer science to sometimes mean an exact copy of digital data. This prior use is now deprecated and the term is now widely understood to mean the actual digital pictures of the document rather than just a copy of digital data that does not represent a picture.
 
@@ -137,7 +137,7 @@ Typically a touch-screen interface with a printer which allows the voter to sele
 
 Election officials may choose to use BMDs to reduce ambiguity of what is voted, including write-ins, because those are keyed in. However, BMDs provide lower verifiability. Voters tend not to check the printed ballot summary card for accuracy and the QR Code could potentially be different from what is printed. Also, there is also no way to verify that all the contests and options were presented to the voter in their private voting session by looking at the ballot itself. In contrast, a [hand-marked paper ballot](#hand-marked-paper-ballot) provides all contests and options in printed form and can be verified. Since the BMD device does not have any internal memory and produces a durable paper record, they are an improvement over _[Direct Recording Electronic (DRE)](#direct-recording-electronic-dre-voting-machines)_ devices.
 
-For [ES&S](#election-systems-&-software-es&s) and [Dominion](#dominion-voting-systems-dominion), they use _[barcodes](#barcode)_ or _[QR Codes](#qr-code)_, respectively, which unfortunately cannot be easily verified by the voter. Therefore, AuditEngine does not use the barcodes or QR Codes and instead uses _[OCR (optical character recognition)](#optical-character-recognition-ocr)_ to read the selections from the human-readable summary, and this will detect the possibility that the barcode or QR code does not express the selections of the voter.
+For [ES&S](#election-systems-&-software-es&s) and [Liberty Vote](#dominion-voting-systems-dominion), they use _[barcodes](#barcode)_ or _[QR Codes](#qr-code)_, respectively, which unfortunately cannot be easily verified by the voter. Therefore, AuditEngine does not use the barcodes or QR Codes and instead uses _[OCR (optical character recognition)](#optical-character-recognition-ocr)_ to read the selections from the human-readable summary, and this will detect the possibility that the barcode or QR code does not express the selections of the voter.
 
 <h3 id="ballot-style">Ballot Style</h3>
 
@@ -199,7 +199,7 @@ A machine-readable graphical artifact, typically linear in form, commonly printe
 
 AuditEngine does not rely on the barcodes to determine the votes on a [BMD](#ballot-marking-device-bmd) [ballot summary card](#ballot-summary-card), but rather reads the printed strings using _[Optical Character Recognition (OCR)](#optical-character-recognition-ocr)_. Sometimes, the term *barcode* is used as a generic term to mean any type of linear or 2-d (2-dimensional) code, such as a *[QR Code](#qr-code)*, or a _Datamatrix_ code which is similar to a QR Code. 2-d codes have superior error detection and correction.
 
-Both [ES&S](#election-systems-&-software-es&s) and [Dominion](#dominion-voting-systems-dominion) use proprietary barcodes to encode the style on [hand-marked paper ballots](#hand-marked-paper-ballot). See _[card_code](#card_code)._
+Both [ES&S](#election-systems-&-software-es&s) and [Liberty Vote](#dominion-voting-systems-dominion) use proprietary barcodes to encode the style on [hand-marked paper ballots](#hand-marked-paper-ballot). See _[card_code](#card_code)._
 
 <h3 id="bmd-sheet">BMD Sheet</h3>
 
@@ -221,15 +221,15 @@ This term is defined by AuditEngine to refer to an integer or binary code encode
 <h3 id="cast-vote-record-cvr">Cast Vote Record (CVR)</h3>
 
 
-A data file or set of files that provides the outcome of an election, typically broken down to the individual ballot. For [ES&S](#election-systems-&-software-es&s), the CVR is typically a set of Excel spreadsheet files (.xlsx), where each record is an individual ballot [sheet](#sheet) or one [BMD](#ballot-marking-device-bmd) ballot. [Dominion](#dominion-voting-systems-dominion) in their more recent systems uses a variant of the NIST CVR "Common Data Format" and is a set of JSON files or sometimes CSV (comma separated values) files. 
+A data file or set of files that provides the outcome of an election, typically broken down to the individual ballot. For [ES&S](#election-systems-&-software-es&s), the CVR is typically a set of Excel spreadsheet files (.xlsx), where each record is an individual ballot [sheet](#sheet) or one [BMD](#ballot-marking-device-bmd) ballot. [Liberty Vote](#dominion-voting-systems-dominion) in their more recent systems uses a variant of the NIST CVR "Common Data Format" and is a set of JSON files or sometimes CSV (comma separated values) files. 
 
-ES&S also uses this term for PDF files that may be provided where each is a written summary of the voting system evaluation of the vote on that ballot, and so we call these "CVR PDF files" while the spreadsheets are "CVR Spreadsheets". Dominion uses a similar record called the "AuditMark(tm)" which is combined with the ballot images as the third page of the TIFF image file.
+ES&S also uses this term for PDF files that may be provided where each is a written summary of the voting system evaluation of the vote on that ballot, and so we call these "CVR PDF files" while the spreadsheets are "CVR Spreadsheets". Liberty Vote uses a similar record called the "AuditMark(tm)" which is combined with the ballot images as the third page of the TIFF image file.
 
 There are several variants of CVR that are commonly seen:
 
 - **Summary, as Independent text or PDF, or image file:** Sometimes, there is an independent text, PDF, or image file (.png or .tif) that provides a summary of the votes on that ballot. Typically, this summary includes only the options voted for, and whether votes were not cast for a contest, but it does not include options not voted for.
-- **"Flat" files:** ES&S provides an Excel spreadsheet file (.xlsx format) which provides a separate line for each sheet. Dominion also has a similar format (.csv format) with one line for each sheet. The ES&S format provides a separate column for each voting opportunity. For example, if the contest is "vote for 3" contest, then there will be three columns. In each column, there will be either a candidate name, "undervote", "overvote", "write-in" or an image of the write-in area. The Dominion format provides a separate column for each option, with 0 or 1 in each cell. The ES&S spreadsheet files are limited to 99,999 records each, and so there may be multiple files in the set.
-- **"Nested" files:** typically JSON or XML format. Used by Dominion, Hart and Clear Ballot, but each has its own variations on the theme. Generally there will be one block which represents the sheet, which then contains blocks representing each contest, and then blocks for each option voted for. It may have other information as well. This type of CVR may be a set of files that describe the contests, candidates, and other attributes. In some cases, each ballot image will have an associated nested file, and in others, they combine into fewer files, but perhaps still many thousands of chunks.
+- **"Flat" files:** ES&S provides an Excel spreadsheet file (.xlsx format) which provides a separate line for each sheet. Liberty Vote also has a similar format (.csv format) with one line for each sheet. The ES&S format provides a separate column for each voting opportunity. For example, if the contest is "vote for 3" contest, then there will be three columns. In each column, there will be either a candidate name, "undervote", "overvote", "write-in" or an image of the write-in area. The Liberty Vote format provides a separate column for each option, with 0 or 1 in each cell. The ES&S spreadsheet files are limited to 99,999 records each, and so there may be multiple files in the set.
+- **"Nested" files:** typically JSON or XML format. Used by Liberty Vote, Hart and Clear Ballot, but each has its own variations on the theme. Generally there will be one block which represents the sheet, which then contains blocks representing each contest, and then blocks for each option voted for. It may have other information as well. This type of CVR may be a set of files that describe the contests, candidates, and other attributes. In some cases, each ballot image will have an associated nested file, and in others, they combine into fewer files, but perhaps still many thousands of chunks.
 
 <h3 id="certification-election">Certification (Election)</h3>
 
@@ -387,7 +387,7 @@ The District Record should use the same naming conventions, but it will not have
 
 See also [Election](#election-record), [Audit Job](#audit-job), [Job Name](#job-name)
 
-<h3 id="dominion-voting-systems-dominion">Dominion Voting Systems (Dominion)</h3>
+<h3 id="dominion-voting-systems-dominion">Liberty Vote (formerly Dominion Voting Systems)</h3>
 
 
 A major voting system vendor with approximately 37% of the market.
@@ -633,7 +633,7 @@ JSON is an acronym that stands for "Javascript Object Notation". Although this w
 <h3 id="json-cvr-export">JSON CVR Export</h3>
 
 
-We use this term to refer currently only to the [Dominion](#dominion-voting-systems-dominion) [CVR](#cast-vote-record-cvr) Export that provides records in [JSON](#json) format, roughly following the _NIST Common Data Format CVR standard_.
+We use this term to refer currently only to the [Liberty Vote](#dominion-voting-systems-dominion) [CVR](#cast-vote-record-cvr) Export that provides records in [JSON](#json) format, roughly following the _NIST Common Data Format CVR standard_.
 
 <h3 id="lambda">Lambda</h3>
 
@@ -666,7 +666,7 @@ The test ballots are usually marked uniformly and not with light marks, circles,
 
 AuditEngine can audit the LAT ballot images by processing them as if they were from an election, and then comparing the ballots with the known good CVR results. This can test the configuration of AuditEngine, and as a side benefit, evaluating the coverage of the LAT test ballots.
 
-AuditEngine can use the LAT ballot images and LAT CVR to create the [Target Map](#target-map) so the actual election data can be processed with faster turnaround. In this mode, it is best if the LAT CVR includes the "[Ballot Style](#ballot-style)" field ([ES&S](#election-systems-&-software-es&s)) and for [Dominion](#dominion-voting-systems-dominion), the JSON CVR export should be used.
+AuditEngine can use the LAT ballot images and LAT CVR to create the [Target Map](#target-map) so the actual election data can be processed with faster turnaround. In this mode, it is best if the LAT CVR includes the "[Ballot Style](#ballot-style)" field ([ES&S](#election-systems-&-software-es&s)) and for [Liberty Vote](#dominion-voting-systems-dominion), the JSON CVR export should be used.
 
 Note: For a general treatment of the subject of the LAT test ballots, see[ Guidelines for Creating a Deck of Test Ballots (John Washburn)](https://copswiki.org/w/bin/view/Common/M1993)
 
@@ -753,7 +753,7 @@ The operation of AuditEngine is divided into a series of [stages](#stage), where
 <h3 id="poll-tapes-digital-poll-tapes-poll-tapes-audit">Poll Tapes / Digital Poll Tapes / Poll Tapes Audit</h3>
 
 
-Voting machines that are used in polling places typically have a _poll-tape report_ which is printed out by poll workers during an election, and frequently is posted at the polling site with a signed copy turned into the election office. _Digital Poll Tapes_ can be produced by [ES&S](#election-systems-&-software-es&s) voting systems. These are an exact copy of the report produced by the voting system scanner but they are provided as a PDF, LST or TXT files. These files can be processed by AuditEngine to provide another check of the results of the election by comparing the aggregated results for each precinct with the final aggregated report. This audit is not available for [Dominion](#dominion-voting-systems-dominion) systems.
+Voting machines that are used in polling places typically have a _poll-tape report_ which is printed out by poll workers during an election, and frequently is posted at the polling site with a signed copy turned into the election office. _Digital Poll Tapes_ can be produced by [ES&S](#election-systems-&-software-es&s) voting systems. These are an exact copy of the report produced by the voting system scanner but they are provided as a PDF, LST or TXT files. These files can be processed by AuditEngine to provide another check of the results of the election by comparing the aggregated results for each precinct with the final aggregated report. This audit is not available for [Liberty Vote](#dominion-voting-systems-dominion) systems.
 
 <h3 id="precinct">Precinct</h3>
 
@@ -782,7 +782,7 @@ AuditEngine has been designed to accommodate a "Public Oversight" workflow, wher
 
 A 2-dimensional machine-readable graphical artifact consisting of black squares arranged in a square grid on a white background, including some fiducial markers, which can be read by an imaging device such as a camera. They can, in general, be of various sizes and most smartphones have reading ability built into the camera. 
 
-QR Codes are used on BMD [ballot summary cards](#ballot-summary-card) produced by [Dominion](#dominion-voting-systems-dominion) and by the VSAP (Voting System for All People) developed by Los Angeles County, CA. The QR Codes used in the VSAP system can be easily read by a smartphone and the codes compared with annotations on the ballot. The QR Codes used by Dominion are, however, binary in nature and are not readable by a smartphone camera, and are thus not verifiable in the same way that the VSAP codes are.
+QR Codes are used on BMD [ballot summary cards](#ballot-summary-card) produced by [Liberty Vote](#dominion-voting-systems-dominion) and by the VSAP (Voting System for All People) developed by Los Angeles County, CA. The QR Codes used in the VSAP system can be easily read by a smartphone and the codes compared with annotations on the ballot. The QR Codes used by Liberty Vote are, however, binary in nature and are not readable by a smartphone camera, and are thus not verifiable in the same way that the VSAP codes are.
 
 AuditEngine does not use QR Codes to determine the votes on a BMD ballot summary card, but rather reads the printed strings using _[Optical Character Recognition (OCR)](#optical-character-recognition-ocr)_. Sometimes, the term *[barcode](#barcode)* is used as a generic term to mean any type of linear or 2-d code, such as a QR Code.
 
@@ -921,7 +921,7 @@ A small printer that can be added to a [DRE](#direct-recording-electronic-dre-vo
 <h3 id="voting-system">Voting System</h3>
 
 
-A general term to refer to the system used by the district to conduct the election, including the EMS and voting machines, etc. These systems are [Election Systems & Software (ES&S)](#election-systems-&-software-es&s), [Dominion Voting Systems (Dominion)](#dominion-voting-systems-dominion), [Hart Intercivic (Hart)](#hart-intercivic-hart), or any others. AuditEngine strives to be compatible with any voting system that can provide adequate data files in the form of ballot images, [CVR](#cast-vote-record-cvr)s,[ Ballot Style Masters](#ballot-style-masters-bsms) and other related data. See also _[Election management system (EMS)](#election-management-system-ems)._
+A general term to refer to the system used by the district to conduct the election, including the EMS and voting machines, etc. These systems are [Election Systems & Software (ES&S)](#election-systems-&-software-es&s), [Liberty Vote](#dominion-voting-systems-dominion), [Hart Intercivic (Hart)](#hart-intercivic-hart), or any others. AuditEngine strives to be compatible with any voting system that can provide adequate data files in the form of ballot images, [CVR](#cast-vote-record-cvr)s,[ Ballot Style Masters](#ballot-style-masters-bsms) and other related data. See also _[Election management system (EMS)](#election-management-system-ems)._
 
 <h3 id="voting-system-for-all-people-vsap">Voting System for All People (VSAP)</h3>
 

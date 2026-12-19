@@ -163,7 +163,7 @@ AuditEngine requires only a few data items to be exported by the election system
 
 - **For Ballot Image Audits** -- The normal data we need is, at a minimum, the following:
     - **Ballot image archives (BIAs)**, combined into ZIP archives, up to about 50K ballots per archive.
-    - **Cast Vote Records Files (CVRs)** -- in xlsx format (ES&S) or JSON format (Dominion)
+    - **Cast Vote Records Files (CVRs)** -- in xlsx format (ES&S) or JSON format (Liberty Vote)
     - Preferably, **Ballot Style Masters (BSM)** as PDFs in searchable format
         - preferably, with all timing marks and barcodes.
         - or without timing marks or barcodes but with style designation shown on each style.
@@ -195,7 +195,7 @@ We identified 4,904 ballot images that were duplicated, due to a failure of the 
 
 These issues were detected not when the ballots were evaluated by AuditEngine, but rather during the metadata analysis phase.
 
-We have also recently audited Bartow County, GA, which uses Dominion Voting Systems equipment and software. Also, during the development of the platform, we performed audits of elections in Dane County, WI, Wakulla County, FL, Leon County FL and San Francisco, CA.
+We have also recently audited Bartow County, GA, which uses Liberty Vote equipment and software. Also, during the development of the platform, we performed audits of elections in Dane County, WI, Wakulla County, FL, Leon County FL and San Francisco, CA.
 
 You can read the case study report of three counties in FL and associated explanation videos on this page: https://copswiki.org/Common/M1970. Audits of two counties in GA and Dane County, WI are also available for 
 
@@ -240,7 +240,7 @@ When we are working with election districts and quick-turnaround is important, i
 **A: Yes. Audit Engine "reads" the printed text rather than the barcodes.** BMD ballots are those printed by systems that incorporate touch screens to allow the voter to make selections, followed by printing a voted selection summary card. This card, or sheet, includes linear or 2-D barcodes that provide a machine-readable representation of the selections by the voter. These barcodes typically are difficult if not impossible for voters to verify, and instead voters can only verify their selections in printed text. Thus, the part verified by the voter is not read by voting systems. AuditEngine stands alone in the field of ballot image auditing offerings because we perform OCR on the printed selections to determine the vote on the ballot rather than relying on the barcodes. Because we compare that result with the official result in the Cast Vote Record, this essentially puts a check on the possibility that the barcodes might say one thing while the text says something else.
 
 ## Q: What voting systems do you support?
-Currently, we support the two leading voting system vendors, Election Systems & Software (ES&S) and Dominion Voting Systems, and we are working to also support Hart Intercivic. We prefer to the latest generations of these systems which provide a ballot-by-ballot cast-vote-record (CVR) report of the voting system results so we can compare with the voting sytem down to the ballot. The older Dominion and ES&S systems do not provide that level of reporting even if they provide ballot images, and although we can process the images to product an overall tabulation, we can't compare on a ballot-by-ballot basis.
+Currently, we support the two leading voting system vendors, Election Systems & Software (ES&S) and Liberty Vote (formerly Dominion Voting Systems), and we are working to also support Hart Intercivic. We prefer to the latest generations of these systems which provide a ballot-by-ballot cast-vote-record (CVR) report of the voting system results so we can compare with the voting sytem down to the ballot. The older Liberty Vote and ES&S systems do not provide that level of reporting even if they provide ballot images, and although we can process the images to product an overall tabulation, we can't compare on a ballot-by-ballot basis.
 
 ## Q: How many people are involved in doing an audit?
 We need at least one auditor to be in charge of each audit, plus a number of workers who can help with the mapping and adjudication process, to the extent those are required, and any number of observers. The amount of work required is highly dependent on the sheer number of ballots and the smallest margin of victory. If the margin of victory is fairly large, and if we find a relatively small number of disagreements, we may not need to review them all to conclude that the result is consistent. On the other hand, with a very close margin, every disagreement will need to be reviewed. If there are also a large number of write-ins, this can also increase the amount of work involved. At this stage, we are still evaluating how many people are needed in general.
