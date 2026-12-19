@@ -344,7 +344,7 @@ All metadata files and votes from AuditEngine are resolved and flattened to CSV 
 
 The election office's review of a ballot in the [voting system](#voting-system). Election staff decide how to read its votes.
 
-[Dominion](#dominion-voting-systems-dominion) records the result in the [CVR](#cast-vote-record-cvr) as a modified record, beside the original record. See _[Adjudicated / Modified Record](#adjudicated-modified-record)_. [ES&S](#election-systems-&-software-es&s) records none.
+[Liberty Vote](#dominion-voting-systems-dominion) records the result in the [CVR](#cast-vote-record-cvr) as a modified record, beside the original record. See _[Adjudicated / Modified Record](#adjudicated-modified-record)_. [ES&S](#election-systems-&-software-es&s) records none.
 
 It is separate from an [audit adjudication](#audit-adjudication) by AuditEngine's reviewers.
 
