@@ -65,15 +65,57 @@ That checks the verification scans, which in turn check the voting system.
 This is close to what election offices already do.
 Many already have COTS scanners and the software that comes with them.
 
-### Sampling sheets during the original scan
+### Sampling sheets from the original scan
 
-Sheets can be drawn at random as the voting system scans them, and compared with the images it makes.
+Sheets of the original scan can be drawn at random and compared with the images the voting system made.
 This is Bernoulli sampling, described in [Bernoulli Ballot Polling](https://arxiv.org/abs/1812.06361).
 It gives samples like those of a risk-limiting audit.
 
 Each comparison must leave a record. A statement that all sheets matched is not enough.
 For example, staff can photograph each drawn sheet with a phone and enter its ballot ID.
 The image of that sheet is then found later by its ID, and the match can be checked by anyone.
+
+#### How many sheets
+
+The paper uses its sample to recount the votes, which needs most of the ballots when a margin is small.
+Here each sampled sheet is compared with its image instead, which needs far fewer.
+
+An altered image can move a contest's margin by at most two votes.
+So to change the winner of a contest with a margin of 1%, at least half of 1% of the images must be altered.
+If about 600 sheets drawn at random all match their images, the chance of missing that is under 5%.
+In general, the sample is about 6 divided by the margin: 300 sheets at a 2% margin, 1,200 at 0.5%.
+
+The number depends on the margin, not on the size of the election.
+So the rate is the number of ballots divided by the sample.
+For 100,000 ballots and a 1% margin, that is about one ballot in every 170 scanned, or about one in each batch of 200.
+A rate of one in 20,000 would give only 5 sheets for that election, too few to confirm any outcome.
+
+Where each ballot has more than one sheet, multiply the sample by the number of sheets.
+A contest is on only one sheet of each ballot, so its margin is spread over more sheets.
+The rate for each sheet scanned stays the same, because there are as many more sheets to scan.
+
+One sample checks every contest on the sampled sheets.
+The narrowest margin sets its size.
+
+#### Choosing the sheets
+
+The voting system must not know which sheets are chosen.
+This is the inspector game of game theory.
+Anyone who might alter images can be assumed to know the rule for choosing.
+So a rule they can predict, such as the first or last sheet of each batch, can be avoided.
+
+Stopping the scanner at random to pull a sheet does not meet this.
+The scanner knows where it stopped, and altered software could show and keep the true image for that sheet.
+Instead:
+
+- Compare each sheet with the images as delivered after scanning, and hashed. Never compare it with the scanner's screen.
+- Draw the sheets after the images are delivered, so the choice cannot affect them.
+  Where the scanner prints an ID on each sheet as it scans, this is simple.
+  A sheet is drawn from storage, its ID is read from the paper, and its image is found by that ID.
+- Without printed IDs, a sheet is drawn from a sealed batch by counting to a random position, as in a risk-limiting audit.
+  A miscount compares the wrong sheet, so a mismatch is first checked against the sheets next to it.
+- Draw the positions in public, with dice, after the batches are scanned.
+- Keep the photos and the positions sealed until the images are delivered and hashed.
 
 ## Time per sheet
 
