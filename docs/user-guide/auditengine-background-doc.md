@@ -95,8 +95,8 @@ Voting system vendors may claim to have these security features, but we need wid
 ## Ballots and vendors
 
 Most U.S. jurisdictions primarily use equipment from three vendors.
-They are Election Systems & Software (ES&S), Dominion Voting Systems and Hart InterCivic.
-AuditEngine reads the data from ES&S and Dominion systems.
+They are Election Systems & Software (ES&S), Liberty Vote (formerly Dominion Voting Systems) and Hart InterCivic.
+AuditEngine reads the data from ES&S and Liberty Vote systems.
 Support for Hart is in progress.
 Newer vendors include Clear Ballot and VotingWorks.
 
@@ -145,7 +145,7 @@ Ballot images are such records.
 The EMS exports the images.
 For our purposes, they should go into ZIP archives of about 10,000 to 50,000 ballots each.
 AuditEngine accepts the image formats the vendors produce, including PDF, TIFF, PNG, PBM and JPG.
-Current Dominion systems use TIFF, and current ES&S systems use PDF.
+Current Liberty Vote systems use TIFF, and current ES&S systems use PDF.
 One ballot sheet, front and back, typically takes about 20 KB to 500 KB.
 Ballots printed without a gray background are easier to read and make smaller files.
 
@@ -190,14 +190,14 @@ But it gives little help in finding the ballots that caused a difference.[^ballo
 
 CVR files must be machine readable.
 ES&S provides spreadsheets, with one row per ballot sheet.
-Dominion provides JSON files.
-Dominion's files include the original reading of each ballot and any change made in adjudication.
+Liberty Vote provides JSON files.
+Liberty Vote's files include the original reading of each ballot and any change made in adjudication.
 NIST has published a Common Data Format for CVRs.[^nist]
 Vendors do not fully follow it yet, so AuditEngine reads each vendor's own format.
 
 The term "cast vote record" has a second use.
 ES&S can export a PDF for each ballot that shows how it was read.
-Dominion prints a similar summary, called the AuditMark, as the third page of each image file.
+Liberty Vote prints a similar summary, called the AuditMark, as the third page of each image file.
 
 AuditEngine does not rely on these summaries of single ballots.
 A consolidated file is more secure, because it is harder to change a few ballots in it without notice.

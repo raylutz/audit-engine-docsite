@@ -9,7 +9,7 @@ You will be asked to specify the vendor, and then you will be asked for a number
 
 The settings that typically can be set at this time are as follows:
 
--  **vendor** -- either "ES&S" or "Dominion"
+-  **vendor** -- either "ES&S" or "Dominion". Use "Dominion" for Liberty Vote (formerly Dominion Voting Systems).
 -  **district_bias_desc** -- This is a string description of the district bias, based on the turnout, such as "Dark Red", "Dark Blue", "Leans Red", etc.
 - **district_population** -- The total population of the district in a recent report.
 - **district_population_year** -- The year of the district_population value

@@ -1,6 +1,6 @@
 ---
 title: Exporting Guide for AuditEngine
-summary: Step-by-step instructions for Exporting from both ES&S and Dominion Voting Systems.
+summary: Step-by-step instructions for Exporting from both ES&S and Liberty Vote.
 authors:
 - Ray Lutz
 date: 2021-09-28
@@ -20,9 +20,9 @@ remote_url3: https://docs.google.com/document/d/1x_sgk_gcDka9ryzzEWnhKtdy2Z9CGnk
 
 We have compiled step-by-step guides to export data for use by AuditEngine for each of the following vendors. These step-by-step guides will help election staff to export the data we need to perform our audits.
 
-### Dominion Voting Systems Exporting Guide
+### Liberty Vote (formerly Dominion Voting Systems) Exporting Guide
 
-**[Dominion Voting Systems -- Exporting Guide](dom_exporting_guide.md)**
+**[Liberty Vote -- Exporting Guide](dom_exporting_guide.md)**
 
 ### Election Systems & Software (ES&S) Exporting Guide
 

@@ -276,7 +276,7 @@ Those hashes stay the same if the file is ever repacked.
 
 ## Liberty Vote systems
 
-Liberty Vote, formerly Dominion Voting Systems, keeps track of batches.
+Liberty Vote keeps track of batches.
 Liberty Vote names the images of each sheet by its tabulator, batch and sequence number, as in 00035_00177_000012,
 the twelfth sheet of batch 177 on tabulator 35. The CVR lists the tabulator and batch of each record.
 So a drawn batch can be found both in storage and among the images, and compared sheet by sheet.

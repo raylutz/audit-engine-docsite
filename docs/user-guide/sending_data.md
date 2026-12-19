@@ -30,7 +30,7 @@ For ease of handling, please archive the ballot image data into ZIP archives. Ea
 
 We recommend the free utility 7-zip.org, because the Windows integrated zipper and extractor can be very slow. (Most particularly, avoid right-clicking on any zip folder in Windows or it can take almost forever!) However, if you use this utility, please use the industry standard ` .zip` format rather than the proprietary ` .7z` format. This is very important for our application to use this data, and is a requirement. Also, do not double-zip the data.
 
-Dominion Cast Vote Records in JSON format should also be combined into one ZIP archive as there may be many hundreds or thousands of files. ES&S Cast Vote Records in .xlsx format can be provided without zipping. There are up to 99,999 ballot images per file, so there may be a few files, and zipping is optional. Ballot Style Masters (PDFs) should be included in one zip archive.
+Liberty Vote (formerly Dominion Voting Systems) Cast Vote Records in JSON format should also be combined into one ZIP archive as there may be many hundreds or thousands of files. ES&S Cast Vote Records in .xlsx format can be provided without zipping. There are up to 99,999 ballot images per file, so there may be a few files, and zipping is optional. Ballot Style Masters (PDFs) should be included in one zip archive.
 
 
 ## Step 2: Securing Data using Hashes and Security Keys

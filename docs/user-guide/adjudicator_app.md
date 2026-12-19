@@ -107,7 +107,7 @@ The process of adjudication can be summarized as follows:
 | cvr_orig_tot_votes   | Original CVR detected at least one vote in this contest      |
 | audit==cvr_orig      | The evaulation by the Audit system is equal to that in the original CVR, including if there are writeins, overvotes and undervotes. |
 | **MODIFIED CVR**     | _These attibutes are established by the modified (adjudicated) CVR from the voting system._ |
-| has_cvr_modi         | The CVR has an adjudication record for this ballot. Note that this is currently only available from Dominion with JSON CVR. If a modified record exists, it normally means that one or more contests have been modified. Just because a modified record exists does not mean that all contests were reviewed. |
+| has_cvr_modi         | The CVR has an adjudication record for this ballot. Note that this is currently only available from Liberty Vote (formerly Dominion Voting Systems) with JSON CVR. If a modified record exists, it normally means that one or more contests have been modified. Just because a modified record exists does not mean that all contests were reviewed. |
 | cvr_modi_overvotes   | The Adjudicated CVR detected overvotes in this contest.      |
 | cvr_modi_undervotes  | The Adjudicated CVR detected undervotes in this contest.     |
 | cvr_modi_writeins    | The Adjudicated CVR detected write-ins in this contest.      |

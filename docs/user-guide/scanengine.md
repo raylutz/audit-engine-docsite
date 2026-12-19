@@ -54,7 +54,7 @@ This method is not discussed much by RLA supporters, but it is a viable method f
 
 ##### **Batch Comparison Audit:** 
 
-This method is the same as the batch polling audit, but it requires that the batches are identified in the CVR (or by *AuditEngine*), so they can be compared with physical batch. Unfortunately, not all voting systems identify batches. Dominion does, for example, but ES&amp;S does not (in many cases). When not identified, then RLA *comparison* audits are not feasible.<br/>In this method, batches are randomly selected, cover sheets printed, and are fetched from physical storage, and then scanned using the cover sheet identifying the batch. Once scanned, the batches can be processed by AuditEngine to evaluate the vote and compare with the batches in the CVR to determine the number of overstatements and understatements in each batch, and then evaluating the risk.
+This method is the same as the batch polling audit, but it requires that the batches are identified in the CVR (or by *AuditEngine*), so they can be compared with physical batch. Unfortunately, not all voting systems identify batches. Liberty Vote (formerly Dominion Voting Systems) does, for example, but ES&amp;S does not (in many cases). When not identified, then RLA *comparison* audits are not feasible.<br/>In this method, batches are randomly selected, cover sheets printed, and are fetched from physical storage, and then scanned using the cover sheet identifying the batch. Once scanned, the batches can be processed by AuditEngine to evaluate the vote and compare with the batches in the CVR to determine the number of overstatements and understatements in each batch, and then evaluating the risk.
 
 ##### **Ballot Comparison Audit:** 
 

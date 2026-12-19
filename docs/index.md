@@ -69,7 +69,7 @@ First, the data must be assembled for use by AuditEngine. Most of this is alread
     - The ballot images are then uploaded to our datacenter so we can process them using thousands of computers in parallel. See [Sending Election Data to AuditEngine](user-guide/sending_data.md) for instructions.
 - **Cast Vote Records (CVRs):**
     - Officials can produce cast-vote-record files (CVRs) which lists the results of their interpretation of the ballots. 
-    - AuditEngine currently supports the ES&S format and the Dominion format.
+    - AuditEngine currently supports the ES&S format and the Liberty Vote (formerly Dominion Voting Systems) format.
     - If any ballots are suppressed for privacy reasons, the total number of ballots suppressed and their vote totals should be provided.
     - AuditEngine can also be run without the CVR but some additional information is required:
         - **Results Summary:** The official (or unofficial) results that _should_ match the totals from the cast-vote-records file, but may not if any ballots have been suppressed for privacy concerns.  For some systems, we can scrape the data from the official election website report.
@@ -94,8 +94,8 @@ First, the data must be assembled for use by AuditEngine. Most of this is alread
 
 
 ### Guides:
-- [Exporting Guide](user-guide/exporting_guide.md) -- Guide for election staff to export ballot images, Cast-vote records, and Ballot Style Masters from ES&S, Dominion, or Hart systems.
-    - [Dominion Exporting Guide](user-guide/dom_exporting_guide.md) -- step-by-step instructions for exporting ballot images, cast vote records, and ballot style masters from the Dominion voting system.
+- [Exporting Guide](user-guide/exporting_guide.md) -- Guide for election staff to export ballot images, Cast-vote records, and Ballot Style Masters from ES&S, Liberty Vote, or Hart systems.
+    - [Liberty Vote Exporting Guide](user-guide/dom_exporting_guide.md) -- step-by-step instructions for exporting ballot images, cast vote records, and ballot style masters from the Liberty Vote voting system.
     - [ES&S Exporting Guide](user-guide/ess_exporting_guide.md) -- step-by-step instructions for exporting ballot images, cast vote records, and ballot style masters from the Election Software & Systems (ES&S) voting system.
     - [Hart Exporting Guide](user-guide/hart_exporting_guide.md) -- step-by-step instructions for exporting ballot images, cast vote records, and ballot style masters from the Hart InterCivic voting system.
 
@@ -127,12 +127,12 @@ First, the data must be assembled for use by AuditEngine. Most of this is alread
             - Use CSV (character separated data) or .xlsx format. 
             - Please limit the size of any single .xlsx file to no more than 99,999 records (100,000) lines by splitting into several files if needed. 
             - Please compress each file using ZIP.
-        - Dominion Legacy Format:
+        - Liberty Vote Legacy Format:
             - This is a CSV "tidy" format which has only a few columns and many records. 
             - Each record contains fields that identify the data value, and one data value.
             - Please compress each file using ZIP.
             - This format has been generally used for batch or precinct level reports and not broken down by ballot.
-        - Dominion JSON CVR format:
+        - Liberty Vote JSON CVR format:
             - This format is similar to the NIST standard but is not an exact implementation.
             - It results in typically one JSON file per batch on a given tabulator.
             - For example, in the 2020 Primary in San Francisco, more than 13,000 files resulted.
