@@ -83,9 +83,9 @@ These times were measured in San Diego County.
 | :----- | :------------- | :----- |
 | Hand tally, 2010 | About 5 minutes | A precinct of 200 ballots took about 16 hours: 14 hours of tallying and 2 hours of overhead. On the video, the tallying alone took 255 seconds a sheet. See [the 2010 manual tally](https://copswiki.org/Common/M1903). |
 | Hand tally, 2026 | About 10 minutes | Timed by observers of the 2026 manual tally. |
-| Verification scan, 2026 | About 3 seconds | Each operator took about 12 minutes for a batch of 240 sheets. See [Equipment](#equipment). |
+| Scan on a production document scanner, 2026 | About 3 seconds | Each operator took about 12 minutes for a batch of 240 sheets. See [Equipment](#equipment). |
 
-So a verification scan is about 100 to 200 times faster per sheet than a hand tally.
+So scanning a sheet is about 100 to 200 times faster than tallying it by hand.
 
 - The hand tally times assume that no batch is tallied again.
   A batch whose totals do not agree is tallied again, sometimes several times.
@@ -147,9 +147,9 @@ Canon's manual says to feed sheets by hand, one at a time, in that mode.
 Whether the feeder takes a stack of longer sheets is not yet known.
 Test it with real sheets before planning the scan.
 
-![Six desktop scanners in a row, each with an operator, making verification images](../images/image_verification/san_diego_six_scanners.webp)
+![A scanning team making ballot images on six desktop scanners](../images/image_verification/san_diego_six_scanners.webp)
 
-*Six scanners making verification images in San Diego County, 2026.*
+*A scanning team making ballot images using Canon DR-G21xx series duplexing scanners in San Diego, 2026.*
 
 In the video this photo comes from, each operator took about 12 minutes for a batch of 240 sheets.
 That is about 3 seconds a sheet.
